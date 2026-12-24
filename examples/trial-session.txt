@@ -1,0 +1,156 @@
+you> remember my household members are Aryan, Sam
+[demo] plan: remember household members
+Remembered: your household members is Aryan, Sam.
+
+you> add chore: vacuum living room every 7 days
+[demo] plan: add chore vacuum living room
+Added chore: #1 vacuum living room (living room) every 7 day(s), unassigned, due today. Verified in your chore list.
+
+you> add chore wash dishes daily in kitchen
+[demo] plan: add chore wash dishes
+Added chore: #2 wash dishes (kitchen) every 1 day(s), unassigned, due today. Verified in your chore list.
+
+you> add chore clean bathroom every 2 weeks
+[demo] plan: add chore clean bathroom
+Added chore: #3 clean bathroom (bathroom) every 14 day(s), unassigned, due today. Verified in your chore list.
+
+you> rotate chores
+[demo] plan: rotate chores across household members
+Rotated 3 chore(s) across Aryan, Sam (Aryan: 2, Sam: 1).
+#1 vacuum living room (living room) every 7 day(s), Aryan, due today
+#2 wash dishes (kitchen) every 1 day(s), Sam, due today
+#3 clean bathroom (bathroom) every 14 day(s), Aryan, due today
+
+you> chores due
+[demo] plan: list chores due now
+Due now:
+#1 vacuum living room (living room) every 7 day(s), Aryan, due today
+#2 wash dishes (kitchen) every 1 day(s), Sam, due today
+#3 clean bathroom (bathroom) every 14 day(s), Aryan, due today
+
+you> done chore vacuum living room
+[demo] plan: complete chore vacuum living room
+Done: vacuum living room. Streak 1, done 1 time(s), next due 2026-12-31. Verified against stored state.
+
+you> cleaning plan
+[demo] plan: build a cleaning plan
+Cleaning plan, next 7 days:
+Today (2026-12-24): wash dishes [kitchen] (Sam); clean bathroom [bathroom] (Aryan)
+Friday (2026-12-25): wash dishes [kitchen] (Sam)
+Saturday (2026-12-26): wash dishes [kitchen] (Sam)
+Sunday (2026-12-27): wash dishes [kitchen] (Sam)
+Monday (2026-12-28): wash dishes [kitchen] (Sam)
+Tuesday (2026-12-29): wash dishes [kitchen] (Sam)
+Wednesday (2026-12-30): wash dishes [kitchen] (Sam)
+
+you> pantry add rice 5 kg low at 1
+[demo] plan: add rice to pantry
+Pantry: rice 5 kg (warn at 1).
+
+you> pantry add eggs 12 items low at 4
+[demo] plan: add eggs to pantry
+Pantry: eggs 12 items (warn at 4).
+
+you> pantry add peas 1 pack
+[demo] plan: add peas to pantry
+Pantry: peas 1 pack (warn at 1).
+
+you> pantry add milk 1 l low at 1 expires 2026-12-26
+[demo] plan: add milk to pantry
+Pantry: milk 1 l (warn at 1), expires 2026-12-26.
+
+you> use rice 4
+[demo] plan: use 4.0 of rice
+Used 4 kg of rice. 1 kg left. That is at or below your low level, add it to the shopping list.
+
+you> low stock
+[demo] plan: check low stock
+Running low:
+- rice: 1 kg (warn at 1)
+- peas: 1 pack (warn at 1)
+- milk: 1 l (warn at 1)
+Say 'add to shopping list <item>' to queue a restock.
+
+you> expiring soon
+[demo] plan: check expiry dates
+Expiring soon:
+- milk: 2 day(s) left
+
+you> what can i cook
+[demo] plan: suggest meals from the pantry
+Meal ideas from what your pantry actually holds:
+- Egg fried rice: have rice, eggs, peas; missing soy sauce
+- Rice and lentil bowl: have rice; missing lentils, onion, garlic
+- Oat breakfast bowl: have milk; missing oats, banana, honey
+- Chickpea curry: have rice; missing chickpeas, onion, tomatoes
+
+you> add to shopping list milk x2
+[demo] plan: add milk to shopping list
+Added to shopping list: milk x2.
+
+you> add to shopping list bread
+[demo] plan: add bread to shopping list
+Added to shopping list: bread x1.
+
+you> shopping list
+[demo] plan: show the shopping list
+Shopping list:
+- milk x2
+- bread x1
+
+you> bought bread
+[demo] plan: mark bread bought
+Bought: bread x1. 1 item(s) left.
+
+you> maintenance add replace hvac filter every 90 days
+[demo] plan: track replace hvac filter
+Tracking maintenance: replace hvac filter every 90 day(s), next due 2027-03-24.
+
+you> maintenance list
+[demo] plan: list maintenance
+Maintenance:
+- replace hvac filter every 90 day(s), due in 90 day(s)
+
+you> remind me to water plants tomorrow
+[demo] plan: set reminder water plants
+Reminder set: water plants on 2026-12-25.
+
+you> track follow up landlord repair
+[demo] plan: track follow up landlord repair
+Tracking follow up: landlord repair. It stays open until you resolve it.
+
+you> delete all chores
+[demo] plan: ask before: delete all chores
+That needs your yes first.
+#1 [high risk] Delete all chores
+  Consequence: Every chore, streak and rotation is removed. This cannot be undone.
+  Reply: approve 1, edit 1: new title, reject 1, or snooze 1
+
+you> reject 1
+[demo] plan: reject approval 1
+Rejected: Delete all chores. Nothing was changed.
+
+you> briefing
+[demo] plan: build today's home briefing
+Home briefing for 2026-12-24.
+Chores due now:
+  - #2 wash dishes (kitchen) every 1 day(s), Sam, due today
+  - #3 clean bathroom (bathroom) every 14 day(s), Aryan, due today
+Pantry running low: rice (1 kg), peas (1 pack), milk (1 l)
+Expiring soon: milk (2 day(s) left)
+Shopping list: 1 item(s) to buy.
+Open follow ups: landlord repair
+
+you> home stats
+[demo] plan: summarize the home
+Home stats:
+- chores: 3 tracked, 1 completion(s) logged
+- shopping: 1 to buy, 1 bought
+- pantry: 4 item(s), 3 running low
+- maintenance: 1 schedule(s)
+- open follow ups: 1
+
+you> how do i fix a leaky faucet
+[demo] plan: no local tool matched
+Offline demo mode: no working Gemini key, so I will not invent an answer to that. Every home tool still works offline. Type help to see them, or set GEMINI_API_KEY for live Gemini answers.
+
