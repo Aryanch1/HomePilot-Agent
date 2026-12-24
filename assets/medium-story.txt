@@ -1,0 +1,26 @@
+TITLE
+I Built HomePilot, a Home Assistant That Shares the Chores Fairly
+
+SUBTITLE
+Chores, pantry, shopping and upkeep in plain words, with an approval inbox before anything destructive happens.
+
+BODY
+Every home runs on invisible work. Someone remembers the filter. Someone notices the milk. Someone always ends up doing the bathroom. I built HomePilot to carry that invisible work so the people in the house do not have to.
+
+HomePilot is a home helper assistant you talk to in plain words. You say add chore vacuum living room every 7 days, and it understands the room, the rhythm and the job. You tell it who shares the home, and one command rotates every chore fairly across everyone. No charts on the fridge. No quiet resentment about who did what last.
+
+The pantry is where it earned my trust. HomePilot tracks real quantities, warns you before rice runs low, and flags milk that expires in two days. Ask what can i cook and it answers from what your pantry actually holds, naming what you have and what is missing. An empty pantry gets an honest answer, never an invented meal. Using more than you have is refused, because a helpful assistant should never fake the state of your home.
+
+Maintenance gets the same treatment. Replace the filter every 90 days, test the smoke alarm, descale the kettle. HomePilot keeps the schedule and surfaces what is coming in one calm daily briefing with chores due, low stock, expiry warnings and the shopping list.
+
+The part I care about most is restraint. Deleting every chore or clearing the whole pantry never happens on one command. Those requests wait in an approval inbox with a risk label and a plain consequence line, and you approve, edit, reject or snooze with one word. Stale requests expire on their own. Nothing is ordered, bought or sent anywhere.
+
+Under the hood it is one agent loop with two engines that behave identically, Python on desktop and JavaScript on mobile and web. Every command is planned, run through a named tool, and verified against stored state before HomePilot calls it done. Gemini answers general questions when a key is present, and without one it says plainly that it is in offline demo mode while every home tool keeps working.
+
+One honest learning from building it: my first trial run told me I could cook chickpea curry because the pantry held peas. The matching was too loose and the assistant sounded confident while being wrong. I tightened the matching, and now it only claims ingredients you truly have. Small honesty bugs like that are exactly why I test with realistic sessions before calling anything finished.
+
+HomePilot ships as a Windows desktop app, an Android app, and open source you can run yourself. The code, the tests and the downloads live here: https://github.com/Aryanch1/HomePilot-Agent
+
+A calm home is not an accident. It is a system that remembers, shares fairly, and asks before it acts. That is the assistant I wanted, so I built it.
+
+Follow for more. Your support helps me bring you more builds every day.
